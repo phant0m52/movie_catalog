@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/movie_catalog/static/css/main.92ca4da2.css",
+    "main.js": "/movie_catalog/static/js/main.54757260.js",
+    "index.html": "/movie_catalog/index.html",
+    "main.92ca4da2.css.map": "/movie_catalog/static/css/main.92ca4da2.css.map",
+    "main.54757260.js.map": "/movie_catalog/static/js/main.54757260.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.92ca4da2.css",
+    "static/js/main.54757260.js"
+  ]
+}
